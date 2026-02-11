@@ -1,0 +1,37 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+
+  <!-- Enlace a los estilos -->
+  <ui:Style src="../USS/Creditos.uss" />
+
+  <!-- Fondo principal -->
+  <ui:VisualElement name="CreditosRoot" class="fondo">
+
+    <!-- Barra superior -->
+    <ui:VisualElement class="barra-superior">
+      <ui:VisualElement class="barra-contenido">
+        <ui:Image class="icono-credits" src="../Imagenes/creditoslogo.png" />
+        <ui:Label class="titulo-barra" text="CRÉDITOS" />
+      </ui:VisualElement>
+      <ui:Image name="btnCerrarCreditos" class="boton-cerrar" src="../Imagenes/cierrelogo.png" />
+    </ui:VisualElement>
+
+    <!-- Contenido central -->
+    <ui:VisualElement class="contenedor-texto">
+      <ui:Label class="titulo-juego" text="FORSAKEN BONDS" />
+      <ui:Label class="rol" text="Desarrolladora" />
+      <ui:Label class="nombre" text="KYFUSEN" />
+      <ui:Label class="rol" text="Diseñadora UI" />
+      <ui:Label class="nombre" text="BEATRIZ GARCÍA" />
+      <ui:Label class="rol" text="Agradecimientos" />
+      <ui:Label class="nombre" text="ANE BILBAO BIRT" />
+    </ui:VisualElement>
+
+
+  </ui:VisualElement>
+
+      <!-- Iconos inferiores -->
+    <ui:VisualElement>
+      <ui:Image class="icono-accesibilidad" src="../Imagenes/accesibilidad.png" />
+      <ui:Image class="logo-juego" src="../Imagenes/logo.png" />
+    </ui:VisualElement>
+</ui:UXML>

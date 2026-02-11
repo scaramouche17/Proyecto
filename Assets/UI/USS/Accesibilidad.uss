@@ -1,0 +1,25 @@
+/* --- ESTADO: ALTO CONTRASTE --- */
+/* Esta clase se añadirá al root para cambiar todo el estilo */
+.alto-contraste-root {
+    background-color: rgb(0, 0, 0) !important;
+}
+
+/* Forzar que todos los textos sean amarillos o blancos sobre negro */
+.alto-contraste-root Label {
+    color: rgb(255, 255, 0) !important;
+    text-shadow: none;
+}
+
+/* Los botones en alto contraste deben ser muy legibles */
+.alto-contraste-root .boton-menu {
+    background-color: rgb(255, 255, 255) !important;
+    color: rgb(0, 0, 0) !important;
+    border-width: 4px;
+    border-color: rgb(255, 255, 0);
+    background-image: none; /* Quitamos la imagen para máxima claridad */
+}
+
+/* --- ESTADO: FUENTE GRANDE --- */
+.fuente-grande Label {
+    -unity-font-style: bold;
+}

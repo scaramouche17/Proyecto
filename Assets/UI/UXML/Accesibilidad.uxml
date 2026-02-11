@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/USS/MenuPrincipal.uss" />
+    <ui:Style src="project://database/Assets/UI/USS/Accesibilidad.uss" />
+    
+    <ui:VisualElement name="AccesibilidadRoot" class="fondo">
+        <ui:Label text="ACCESIBILIDAD" class="titulo" style="align-self: center; margin-top: 50px;" />
+        
+        <ui:VisualElement class="contenedor-texto" style="flex-grow: 1; justify-content: center;">
+            <ui:Button name="btnContraste" text="ALTERNAR CONTRASTE" class="boton-menu" />
+            
+            <ui:VisualElement style="flex-direction: row; gap: 20px; margin-top: 20px;">
+                <ui:Button name="btnBajarFuente" text="A-" class="boton-menu" style="width: 150px;" />
+                <ui:Button name="btnSubirFuente" text="A+" class="boton-menu" style="width: 150px;" />
+            </ui:VisualElement>
+
+            <ui:Button name="btnVolver" text="VOLVER" class="boton-menu" style="margin-top: 40px;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

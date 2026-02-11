@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/USS/MenuPrincipal.uss?fileID=7433441132597879392&amp;guid=72bbd46270e0a324daaf424c42e8d682&amp;type=3#MenuPrincipal" />
+    <ui:VisualElement name="root" class="root">
+        <ui:VisualElement name="background" class="background" />
+        <ui:VisualElement class="main-container">
+            <ui:Label name="tituloJuego" text="FORSAKEN BONDS" class="titulo"/>
+            <ui:VisualElement class="botonera">
+                <ui:Button name="btnContinuar" text="Continuar" class="boton-menu" style="width: 355px;" />
+                <ui:Button name="btnJugar" text="Jugar" class="boton-menu" style="width: 355px;" />
+                <ui:Button name="btnOpciones" text="Opciones" class="boton-menu" style="width: 355px;" />
+                <ui:Button name="btnCreditos" text="Créditos" class="boton-menu" style="width: 355px;" />
+                <ui:Button name="btnSalir" text="Salir" class="boton-menu" style="width: 355px;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Image name="logoJuego" class="logo-juego" />
+    </ui:VisualElement>
+    <ui:Image name="iconoAccesibilidad" class="icono-accesibilidad" />
+</ui:UXML>

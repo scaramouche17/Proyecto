@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="../USS/MenuPrincipal.uss" />
+    <ui:VisualElement name="VacioRoot" class="fondo" style="justify-content: center; align-items: center;">
+        <ui:Label text="CONTENIDO EN DESARROLLO" class="titulo" style="font-size: 60px;" />
+        <ui:Button name="btnVolver" text="VOLVER" class="boton-menu" />
+    </ui:VisualElement>
+</ui:UXML>

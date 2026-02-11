@@ -1,0 +1,100 @@
+.root {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url("../Imagenes/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* ----- CONTENEDOR PRINCIPAL DEL MENÚ ----- */
+.main-container {
+    position: absolute;
+    left: 250px;     /* Ajustado para 1920x1080 */
+    top: 150px;      /* Ajustado para 1920x1080 */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ----- TÍTULO ----- */
+.titulo {
+    font-size: 48px;                 /* Más grande como tu mockup */
+    font-weight: bold;
+    color: white;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px black;
+}
+
+/* ----- BOTONERA ----- */
+.botonera {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;                        /* Separación consistente */
+}
+
+.boton-menu {
+    width: 460px;
+    height: 80px;
+    font-size: 40px;
+    margin: 10px;
+    background-image: url("../Imagenes/boton.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    opacity: 1; 
+}
+
+.boton-menu:hover {
+    /*opacity: 1; 
+    background-color: transparent !important;
+    background: linear-gradient(to right, lightgray, white) !important;
+    color: white;
+    font-weight: bold;*/
+
+        background-image: url("../Imagenes/boton_hover.png");
+                background-size:cover;
+    background-repeat:no-repeat;
+            color:white;
+            background-color: black;
+}
+
+
+/* ----- ICONO DE ACCESIBILIDAD ----- */
+.icono-accesibilidad {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 60px;
+    height: 60px;
+    background-image: url("../Imagenes/accesibilidad.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.icono-accesibilidad:hover{
+        background-image: url("../Imagenes/accesibilidad_hover.png");
+}
+
+/* ----- LOGO DEL JUEGO ----- */
+.logo-juego {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 100px;
+    height: 100px;
+    background-image: url("../Imagenes/logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
