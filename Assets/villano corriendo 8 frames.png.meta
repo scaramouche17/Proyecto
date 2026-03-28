@@ -1,0 +1,1213 @@
+fileFormatVersion: 2
+guid: 26a71adae13a91645ac0332d26d6bd59
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_0
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 2518
+        width: 62
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb7f3153ba9390a458b876d8b64a32e6
+      internalID: -685989491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_1
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2532
+        width: 74
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58bd690f50d62bb48b226712a92c0329
+      internalID: -2113713722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 2518
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af9fc7a0e1956c0458fa3ec50d046d82
+      internalID: -1654660939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_3
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 2532
+        width: 70
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 631715b7f309f554581f09196e242b16
+      internalID: -618236658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_4
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 2519
+        width: 58
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4bbddc9845e0749b09e079026a2d55
+      internalID: 2022568078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_5
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 2532
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8906637b8adfe4aa6f045be87f5327
+      internalID: 2072472546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_6
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 2519
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051d7d0fbad9c8f42afdfc1906fcbca2
+      internalID: 673733977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_7
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 2519
+        width: 74
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 662d9e794b638db4399a77a2a97c0251
+      internalID: 529824343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_8
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 2519
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1280ada7cc24b4e4bafc74f688c018ec
+      internalID: -362164730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_9
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 2534
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb57d4307c8fe3946bcc34f957fe4c10
+      internalID: -1588764336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_10
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 2538
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c001cfa613a5d6f41bfcb36926a12539
+      internalID: 12629498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_11
+      rect:
+        serializedVersion: 2
+        x: 2209
+        y: 2532
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26f0c9e1690e50d47935bd74149b4462
+      internalID: -1428875474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_12
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1327
+        width: 284
+        height: 1155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84c2d4b9fbb752844846c37f60527bfa
+      internalID: 1138530021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_13
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1327
+        width: 408
+        height: 1139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532240f578932b249b379ae6759ee8f5
+      internalID: 1727545356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_14
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1327
+        width: 408
+        height: 1139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ec22766d2e00f942b8c1988c4d5a66f
+      internalID: 1607952878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_15
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 1327
+        width: 407
+        height: 1141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f9f26e822c81840a588710a593a529
+      internalID: 1533639619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_16
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1318
+        width: 288
+        height: 1157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f023fe470e4b22143807f8cd884bffe6
+      internalID: -939297028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_17
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 1320
+        width: 307
+        height: 1174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78cf236e7ee4784ba6bda9978cdb683
+      internalID: -1789781719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_18
+      rect:
+        serializedVersion: 2
+        x: 2931
+        y: 1327
+        width: 314
+        height: 1170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68544ebb78e7a714ca4b1a592157dcd2
+      internalID: 1782755671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_19
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 1327
+        width: 273
+        height: 1167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5f2f8cc6092be142aa89c95aa2f6434
+      internalID: 585237418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_20
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1242
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc4dd0fbef0f614dbae3e78919788c9
+      internalID: -1075324955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_21
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 1238
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b1f8b32132221041b2d2d0cb0b92646
+      internalID: 545588349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_22
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1226
+        width: 270
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259cdf7ea4d44c644ae001142ce06e54
+      internalID: 53000886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_23
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1250
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e36193718f87084da8101b7d55ca836
+      internalID: -1375236041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_24
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1242
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdfdc1c44a92d3e45a3cb844ec72b711
+      internalID: 647015644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_25
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1216
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e0c6717ff9c514a9f28c489b492d50
+      internalID: 1619496672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_26
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1238
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2370b14cbe532d41a8805688dcc19a9
+      internalID: -1429050049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_27
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1226
+        width: 192
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b177e0a0166fc3248962c046c845b6f2
+      internalID: -904815958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_28
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1214
+        width: 291
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a740465059f74864a91d47da7ef31d5a
+      internalID: 1749406858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_29
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1214
+        width: 90
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03cff6f75888dfe48b1b054d6a9ccf81
+      internalID: 1597712531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_30
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1250
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77afb9a6efff86e4caeac084d4595697
+      internalID: 2075200500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_31
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 1250
+        width: 90
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ca25701a830b94f928176e0b564035
+      internalID: 788647514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_32
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 1250
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e1b8b371ccec0f4490e9cfc5cdb02a9
+      internalID: 1434579214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_33
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1214
+        width: 530
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8841431abf84c248b296f43bc809a7b
+      internalID: 1922411710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_34
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 1229
+        width: 153
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e2f1a07d739c0429a51fff8e84d822
+      internalID: 2068012995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_35
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 1242
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7486ecde4e91f0a4ca0a4215b822cb0e
+      internalID: -213226152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_36
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 1246
+        width: 300
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b199baf1501629948991076021e64a67
+      internalID: 945527824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_37
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 1214
+        width: 347
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d6c164442ae1a41963eb7b9bb638a2
+      internalID: -1827519780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_38
+      rect:
+        serializedVersion: 2
+        x: 2903
+        y: 1242
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f988a0d6c74533a48a1febe3a8bb13ba
+      internalID: -1040389755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_39
+      rect:
+        serializedVersion: 2
+        x: 2999
+        y: 1238
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db9e014db2edc9146bd5b215524f3203
+      internalID: 1401019689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_40
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 1214
+        width: 89
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9b061cb1459ca468c0ddd4eae466c6
+      internalID: 799260290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_41
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1238
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e6f447d8b98e6243ad7862c3f224a86
+      internalID: -1282676423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_42
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1229
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c1622360ffdb6646bfe2c4faed877b1
+      internalID: -1787888237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_43
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1226
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223a6241c7131664b99b0dc318d9fe61
+      internalID: -470950256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_44
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1229
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b6cc82d1f8abc44b745fa4b90e61a6
+      internalID: 1595942731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_45
+      rect:
+        serializedVersion: 2
+        x: 2913
+        y: 1238
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd72da8adcb817c45b7c03c3b1db6e06
+      internalID: 1034182668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villano corriendo 8 frames_46
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1216
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c116f6477a004b49ac0af0f57e8b7ae
+      internalID: 1875611242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d3ef05ecdabe1264b9521796fef98828
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      villano corriendo 8 frames_0: -685989491
+      villano corriendo 8 frames_1: -2113713722
+      villano corriendo 8 frames_10: 12629498
+      villano corriendo 8 frames_11: -1428875474
+      villano corriendo 8 frames_12: 1138530021
+      villano corriendo 8 frames_13: 1727545356
+      villano corriendo 8 frames_14: 1607952878
+      villano corriendo 8 frames_15: 1533639619
+      villano corriendo 8 frames_16: -939297028
+      villano corriendo 8 frames_17: -1789781719
+      villano corriendo 8 frames_18: 1782755671
+      villano corriendo 8 frames_19: 585237418
+      villano corriendo 8 frames_2: -1654660939
+      villano corriendo 8 frames_20: -1075324955
+      villano corriendo 8 frames_21: 545588349
+      villano corriendo 8 frames_22: 53000886
+      villano corriendo 8 frames_23: -1375236041
+      villano corriendo 8 frames_24: 647015644
+      villano corriendo 8 frames_25: 1619496672
+      villano corriendo 8 frames_26: -1429050049
+      villano corriendo 8 frames_27: -904815958
+      villano corriendo 8 frames_28: 1749406858
+      villano corriendo 8 frames_29: 1597712531
+      villano corriendo 8 frames_3: -618236658
+      villano corriendo 8 frames_30: 2075200500
+      villano corriendo 8 frames_31: 788647514
+      villano corriendo 8 frames_32: 1434579214
+      villano corriendo 8 frames_33: 1922411710
+      villano corriendo 8 frames_34: 2068012995
+      villano corriendo 8 frames_35: -213226152
+      villano corriendo 8 frames_36: 945527824
+      villano corriendo 8 frames_37: -1827519780
+      villano corriendo 8 frames_38: -1040389755
+      villano corriendo 8 frames_39: 1401019689
+      villano corriendo 8 frames_4: 2022568078
+      villano corriendo 8 frames_40: 799260290
+      villano corriendo 8 frames_41: -1282676423
+      villano corriendo 8 frames_42: -1787888237
+      villano corriendo 8 frames_43: -470950256
+      villano corriendo 8 frames_44: 1595942731
+      villano corriendo 8 frames_45: 1034182668
+      villano corriendo 8 frames_46: 1875611242
+      villano corriendo 8 frames_5: 2072472546
+      villano corriendo 8 frames_6: 673733977
+      villano corriendo 8 frames_7: 529824343
+      villano corriendo 8 frames_8: -362164730
+      villano corriendo 8 frames_9: -1588764336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

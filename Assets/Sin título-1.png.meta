@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 4664606b536fb6843a37f430711ca52c
+guid: 246ffc9c147cca7439e7a8f749fe5321
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -48,7 +48,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -72,7 +72,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -110,13 +110,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: splite personaje  principal correr_0
+      name: "Sin t\xEDtulo-1_0"
       rect:
         serializedVersion: 2
-        x: 95
-        y: 438
-        width: 393
-        height: 936
+        x: 30
+        y: 409
+        width: 111
+        height: 105
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -125,20 +125,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b4d3155548915124e8af0a98b8280fbb
-      internalID: -596518330
+      spriteID: e17652412ebd78d40b0bfe034422ac42
+      internalID: -2118374128
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: splite personaje  principal correr_1
+      name: "Sin t\xEDtulo-1_1"
       rect:
         serializedVersion: 2
-        x: 517
-        y: 438
-        width: 420
-        height: 939
+        x: 149
+        y: 409
+        width: 105
+        height: 105
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -147,20 +147,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b3cdf36249fc8e845bd8584c6ae7605c
-      internalID: -768284236
+      spriteID: b4cdf0f5edc4ed94d8cb4dde00815b6d
+      internalID: 1445479440
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: splite personaje  principal correr_2
+      name: "Sin t\xEDtulo-1_2"
       rect:
         serializedVersion: 2
-        x: 940
-        y: 438
-        width: 417
-        height: 939
+        x: 267
+        y: 409
+        width: 90
+        height: 105
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -169,20 +169,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1cd2ad5252ccda5438fc1c9062bb66d3
-      internalID: -1846098967
+      spriteID: 0fa847ed60e1a834cb9ec25f654535ac
+      internalID: -1024878260
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: splite personaje  principal correr_3
+      name: "Sin t\xEDtulo-1_3"
       rect:
         serializedVersion: 2
-        x: 1384
-        y: 437
-        width: 400
-        height: 940
+        x: 401
+        y: 409
+        width: 29
+        height: 105
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -191,8 +191,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bcf6f98de4975a244900e33292a7f9e3
-      internalID: 1563599724
+      spriteID: ce45880323353d748ae701944ffac8b9
+      internalID: 2025610418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sin t\xEDtulo-1_4"
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 409
+        width: 90
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bea7669f17d91247b02952488d050a5
+      internalID: 141943881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sin t\xEDtulo-1_5"
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 409
+        width: 89
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6610226e6f0ce48a8309e4bd6c053b
+      internalID: -1501564606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sin t\xEDtulo-1_6"
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 409
+        width: 88
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 740d5c5c07d37674fbd7a978214cf58e
+      internalID: 1395358978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sin t\xEDtulo-1_7"
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 409
+        width: 95
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f63e3fab4516a2446ae94fe4336df48b
+      internalID: 1813628922
       vertices: []
       indices: 
       edges: []
@@ -201,7 +289,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: dece0e84543dd07428a5861dd0099d8b
+    spriteID: f066bdd22a07b7c44adad5c7bb691590
     internalID: 0
     vertices: []
     indices: 
@@ -213,10 +301,15 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      splite personaje  principal correr_0: -596518330
-      splite personaje  principal correr_1: -768284236
-      splite personaje  principal correr_2: -1846098967
-      splite personaje  principal correr_3: 1563599724
+      "Sin t\xEDtulo-1_0": -2118374128
+      "Sin t\xEDtulo-1_1": 1445479440
+      "Sin t\xEDtulo-1_2": -1024878260
+      "Sin t\xEDtulo-1_3": 2025610418
+      "Sin t\xEDtulo-1_4": 141943881
+      "Sin t\xEDtulo-1_5": -1501564606
+      "Sin t\xEDtulo-1_6": 1395358978
+      "Sin t\xEDtulo-1_7": 1813628922
+      "Sin t\xEDtulo-1_8": -2100243381
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

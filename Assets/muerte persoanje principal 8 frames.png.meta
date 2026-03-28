@@ -1,0 +1,2340 @@
+fileFormatVersion: 2
+guid: 5c3e8e210b51685489ce771aa4195d48
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_0
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 2516
+        width: 20
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1893e7b224360ec4eaf1dc8d478f77af
+      internalID: -1790013251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_1
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 2525
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f45bf0e77ca09e41aea081871f316d7
+      internalID: 1868876058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_2
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 2547
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b79539e5c44ab5f4daf38913db313fb3
+      internalID: -1489941873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_3
+      rect:
+        serializedVersion: 2
+        x: 2494
+        y: 2532
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8aa4296ec70f0744a1b6d3d7dcb883c
+      internalID: -1930956930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_4
+      rect:
+        serializedVersion: 2
+        x: 2946
+        y: 2542
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a99cf15256780439c45ef9034d61e4
+      internalID: 1753698172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_5
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1395
+        width: 419
+        height: 1134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1f2ea332f21174a905bed393ab14ba
+      internalID: -1790977609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_6
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 1357
+        width: 371
+        height: 1162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecfee9dcebc250b41968313e03cfa4cd
+      internalID: -1197490987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_7
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 2501
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f01de6a9e8dfca45b42da236ae1d925
+      internalID: 2135807648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_8
+      rect:
+        serializedVersion: 2
+        x: 2172
+        y: 2514
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2183b340c79668246af882abd03ca18e
+      internalID: -2070788907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_9
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 2436
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9fa79df1dc572a4bbe96f0d5297927b
+      internalID: 431726220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_10
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 2453
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd28a30c248789248ac126e9420e0018
+      internalID: 388623445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_11
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 2388
+        width: 34
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a9c1b68dfb5594c87c012c7347478c
+      internalID: -1941909367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_12
+      rect:
+        serializedVersion: 2
+        x: 3034
+        y: 2460
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 254a34a569ab7c847b35e62a3cf89c53
+      internalID: -51837508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_13
+      rect:
+        serializedVersion: 2
+        x: 3080
+        y: 2396
+        width: 32
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7099b12761d29aa4e822cfe5d512df4f
+      internalID: -657321498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_14
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1403
+        width: 304
+        height: 1013
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08fe60c33a23574c95e00305fcf9fd3
+      internalID: 1005432777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_15
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 2396
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98ad66d0f436388409be25a75a550310
+      internalID: -1323663009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_16
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1390
+        width: 398
+        height: 1032
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2831dd210fd693458d5539b0f5549b2
+      internalID: -1055333817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_17
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 2243
+        width: 60
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4494f74645a235f48ba6687593a04102
+      internalID: 149017089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_18
+      rect:
+        serializedVersion: 2
+        x: 2573
+        y: 2379
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b531cd9687d8cf74bacf91ee094f8050
+      internalID: 1474368576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_19
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 2353
+        width: 40
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec2c6443e4309b44ebf215e3899e4c78
+      internalID: 1273827510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_20
+      rect:
+        serializedVersion: 2
+        x: 2660
+        y: 2331
+        width: 42
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef54a48f71ec834588c6bebb3a6d95f
+      internalID: 1040501738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_21
+      rect:
+        serializedVersion: 2
+        x: 2968
+        y: 2230
+        width: 61
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70a34f76e7e54ac4a85e3ff09f3ac366
+      internalID: -740068842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_22
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 2364
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46bbc3f1a106e6d43ad76610d330d35b
+      internalID: -1958964820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_23
+      rect:
+        serializedVersion: 2
+        x: 3114
+        y: 2339
+        width: 38
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae63c41379a32d8409f1bb8fd2954d42
+      internalID: 1135314368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_24
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1397
+        width: 362
+        height: 962
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d11b0bc123703b408df2e45f2f3293b
+      internalID: -383470541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_25
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 2339
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b96e01970db6584faef6ad683e8ecb2
+      internalID: 1227292225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_26
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 2298
+        width: 51
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52dcc88ba1e7254d903098d60e3a6b5
+      internalID: -689987192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_27
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 2339
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f32bdd5c159e143a03bc309d1931bc
+      internalID: -1140201198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_28
+      rect:
+        serializedVersion: 2
+        x: 2920
+        y: 2307
+        width: 33
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67a2152dc8b83e4b98898b0dc1b9021
+      internalID: -52594976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_29
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 2348
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d16119bbd84cf4aacc457ddb635158
+      internalID: -933549928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_30
+      rect:
+        serializedVersion: 2
+        x: 3093
+        y: 2340
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76511702dad301b4bb30279ff88b61ad
+      internalID: 614342510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_31
+      rect:
+        serializedVersion: 2
+        x: 2501
+        y: 2243
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150870cd1ecce3f409a2740807b19dde
+      internalID: -814048420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_32
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 1979
+        width: 139
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8dcc6401ad75a4d91073cfeee0ce19
+      internalID: -1139496681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_33
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 2189
+        width: 40
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ae67ce9dfba5c43a01c65a1062ae92
+      internalID: -1170029572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_34
+      rect:
+        serializedVersion: 2
+        x: 2922
+        y: 2163
+        width: 37
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c561d192141542a49b8715d145f355e4
+      internalID: 1179583780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_35
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 2252
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658f59fa603605c4abc74ad818295c89
+      internalID: 42796123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_36
+      rect:
+        serializedVersion: 2
+        x: 2968
+        y: 1986
+        width: 144
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7398d586d3dd7384a825286bd42fd91b
+      internalID: 1129199785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_37
+      rect:
+        serializedVersion: 2
+        x: 3110
+        y: 2235
+        width: 31
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44802ff8e3d4e1540af2958051a198a5
+      internalID: 1151323887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_38
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 2163
+        width: 33
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b5429c2bcb17844953fbb391126d65
+      internalID: 82879421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_39
+      rect:
+        serializedVersion: 2
+        x: 2676
+        y: 2132
+        width: 33
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f169a809aa336514caa6870dcd5ee4e3
+      internalID: 662212585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_40
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 2196
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b890397c4d50807449f3c55227254ddc
+      internalID: 1250943741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_41
+      rect:
+        serializedVersion: 2
+        x: 3130
+        y: 2139
+        width: 34
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778eee2c69289ce4c831b49c56cc2f01
+      internalID: -1976088044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_42
+      rect:
+        serializedVersion: 2
+        x: 2643
+        y: 2041
+        width: 44
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 272bd78a10879c34286965e4d6f6ec21
+      internalID: 1908440580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_43
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 2047
+        width: 51
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5dcdcc895b4812479782bc4cfd44004
+      internalID: -1477604039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_44
+      rect:
+        serializedVersion: 2
+        x: 2494
+        y: 1992
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf66d073e70c4d4d857787e771fa939
+      internalID: -1675107782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_45
+      rect:
+        serializedVersion: 2
+        x: 2575
+        y: 1908
+        width: 27
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f21f15c7e7d7d45a74be50425f160e
+      internalID: -823185874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_46
+      rect:
+        serializedVersion: 2
+        x: 2946
+        y: 1993
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7cf19a13743f6b45833c6bb29ed4d0c
+      internalID: -156662378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_47
+      rect:
+        serializedVersion: 2
+        x: 3025
+        y: 1908
+        width: 28
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cddce9697c8997341996da5e345b58b8
+      internalID: -1302620763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_48
+      rect:
+        serializedVersion: 2
+        x: 3577
+        y: 1969
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 049dad480e7d8e6439574ef6d2a5868b
+      internalID: -1682898502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_49
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 1944
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b56523d71b7cae34b810c1bcc3150916
+      internalID: 674392325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_50
+      rect:
+        serializedVersion: 2
+        x: 3092
+        y: 1944
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d7ba064499e50479c7c190d2ffca71
+      internalID: -1645982283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_51
+      rect:
+        serializedVersion: 2
+        x: 3365
+        y: 1905
+        width: 22
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9aa175fccc7bc4599818bb48e735d9
+      internalID: 763802241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_52
+      rect:
+        serializedVersion: 2
+        x: 3426
+        y: 1897
+        width: 35
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b27e28bc3b64f6544bdf800190ba68ea
+      internalID: 1946194673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_53
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 1875
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1329e3eb2f3bc64dbf52f0b564a3889
+      internalID: -634588415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_54
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1833
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 238c080006cd22a45abf9af98b8a7b7c
+      internalID: -1037006173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_55
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 1875
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa58da0f343739245ae4b86f5394907f
+      internalID: 1456392605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_56
+      rect:
+        serializedVersion: 2
+        x: 2985
+        y: 1879
+        width: 33
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e967f686e3ef4d44b8613d7fdc7b0dc
+      internalID: -934652763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_57
+      rect:
+        serializedVersion: 2
+        x: 3014
+        y: 1840
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12b9f05c0425fbb4b8feaf8ab16dbde7
+      internalID: 512180609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_58
+      rect:
+        serializedVersion: 2
+        x: 3047
+        y: 1881
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1bd264929499c4bb765fead292d25b
+      internalID: 1115196351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_59
+      rect:
+        serializedVersion: 2
+        x: 2619
+        y: 1825
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a101e7267d1e94b448ea625d66ac4710
+      internalID: -774438681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_60
+      rect:
+        serializedVersion: 2
+        x: 3073
+        y: 1831
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdcdabda78a90644091968050b49d6a4
+      internalID: -214238408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_61
+      rect:
+        serializedVersion: 2
+        x: 3389
+        y: 1800
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0557fb79d9f1b24b81c5f3faf2ba546
+      internalID: 1175404287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_62
+      rect:
+        serializedVersion: 2
+        x: 3494
+        y: 1807
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ab2b2919650910449660469aa107459
+      internalID: 783626793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_63
+      rect:
+        serializedVersion: 2
+        x: 3551
+        y: 1744
+        width: 56
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10cee99b9fc30304dbfeb6d6c01e63ae
+      internalID: 1992150025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_64
+      rect:
+        serializedVersion: 2
+        x: 2564
+        y: 1711
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be74fae4c1a460479d3db8472193eaf
+      internalID: 1275551788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_65
+      rect:
+        serializedVersion: 2
+        x: 3016
+        y: 1711
+        width: 46
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fb99a43a4d8b1747ae611d64c116afc
+      internalID: -621825811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_66
+      rect:
+        serializedVersion: 2
+        x: 3044
+        y: 1766
+        width: 22
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08adc12170914c4489d90e07fa523db9
+      internalID: 1151430856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_67
+      rect:
+        serializedVersion: 2
+        x: 3402
+        y: 1702
+        width: 35
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e6102485c697d94ab2041bebfa08556
+      internalID: -1481064105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_68
+      rect:
+        serializedVersion: 2
+        x: 2547
+        y: 1735
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac02a9db64b27746ad9e03400785555
+      internalID: -183412395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_69
+      rect:
+        serializedVersion: 2
+        x: 2999
+        y: 1735
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e155844478ed84b8c6bc94b342d3b9
+      internalID: -1126166334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_70
+      rect:
+        serializedVersion: 2
+        x: 3472
+        y: 1711
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b106541ed5288aa42bd0890ec84431c0
+      internalID: 1285639044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_71
+      rect:
+        serializedVersion: 2
+        x: 2527
+        y: 1687
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e556907032e3fbb4dbcb2dc5fe6f617d
+      internalID: -1979175421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_72
+      rect:
+        serializedVersion: 2
+        x: 2577
+        y: 1663
+        width: 20
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6221cdda1cd80e4d93ccefdc6ad551a
+      internalID: 215003124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_73
+      rect:
+        serializedVersion: 2
+        x: 2983
+        y: 1687
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3c1a1f6c52f3e4fb295c54378b0564
+      internalID: 1792574790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_74
+      rect:
+        serializedVersion: 2
+        x: 3031
+        y: 1670
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ad4554c24a448479819e0310e9c530
+      internalID: 1315121553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_75
+      rect:
+        serializedVersion: 2
+        x: 3448
+        y: 1661
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a12f8ec7a8e79439860c847e4f6fca
+      internalID: 1828672354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_76
+      rect:
+        serializedVersion: 2
+        x: 3518
+        y: 1678
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1438711fbc9da524aa1abec8407b4850
+      internalID: -763921264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_77
+      rect:
+        serializedVersion: 2
+        x: 3566
+        y: 1663
+        width: 18
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1431df96eca51464c99ba41d27b482d5
+      internalID: 1109501965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_78
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1573
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970150f4c6751c14093b8de830de0040
+      internalID: 1355490402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_79
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 1412
+        width: 175
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f56c5774c57faf4e8d92cdf40cd2ee1
+      internalID: -630494687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_80
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 1622
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b1d15aed3ebbd84a94a32059d0a8923
+      internalID: -1449441589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_81
+      rect:
+        serializedVersion: 2
+        x: 2894
+        y: 1412
+        width: 177
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90ec974a924b532439f1c1a240f66bfa
+      internalID: -1896205257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_82
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 1622
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49ed9741fe36d94fa5e39b68c3f3b45
+      internalID: -123723203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_83
+      rect:
+        serializedVersion: 2
+        x: 3298
+        y: 1347
+        width: 397
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e010b5cac38bdea44ac596d38c305eac
+      internalID: 2107041446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_84
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 1412
+        width: 138
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c734740df08b951478e4285e752258c0
+      internalID: 110369463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_85
+      rect:
+        serializedVersion: 2
+        x: 2614
+        y: 1357
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a45781c3bac22d479671880df7779b7
+      internalID: -2074534485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_86
+      rect:
+        serializedVersion: 2
+        x: 3049
+        y: 1357
+        width: 139
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b95838aaebcdbd34daa6e71213c550c0
+      internalID: -151225743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_87
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1216
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5325f09d07500fe43ab82de8f897dbc4
+      internalID: -1460454119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_88
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1214
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2777bacb8ec9b24f9e435ed263bcc4f
+      internalID: 725671776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_89
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1214
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67e9c71ebc45bf340b9964e8300e01bf
+      internalID: 1034358542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_90
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 1214
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dfdf0ff0faa07849b0f55137ed65881
+      internalID: -1685275580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_91
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 1214
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08ab249ebb9eaab4da71f8797c37c8cd
+      internalID: -800122003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_92
+      rect:
+        serializedVersion: 2
+        x: 2556
+        y: 1214
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2400d943f4fde4c4f9704adc211cf9c2
+      internalID: 1004990116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_93
+      rect:
+        serializedVersion: 2
+        x: 3020
+        y: 1214
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c83bb5cffd8b0c448ec3a49762b227e
+      internalID: 638644509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_94
+      rect:
+        serializedVersion: 2
+        x: 3479
+        y: 1214
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d67f265e88a7f64fa86a315b62559a8
+      internalID: -880138327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: muerte persoanje principal 8 frames_95
+      rect:
+        serializedVersion: 2
+        x: 3505
+        y: 1216
+        width: 4
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081b2e22ca54a5c4e86d37ac2d4ffb32
+      internalID: -319128360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f7f4f3f7ca056a74ba1adcd81898a0f5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      muerte persoanje principal 8 frames_0: -1790013251
+      muerte persoanje principal 8 frames_1: 1868876058
+      muerte persoanje principal 8 frames_10: 388623445
+      muerte persoanje principal 8 frames_11: -1941909367
+      muerte persoanje principal 8 frames_12: -51837508
+      muerte persoanje principal 8 frames_13: -657321498
+      muerte persoanje principal 8 frames_14: 1005432777
+      muerte persoanje principal 8 frames_15: -1323663009
+      muerte persoanje principal 8 frames_16: -1055333817
+      muerte persoanje principal 8 frames_17: 149017089
+      muerte persoanje principal 8 frames_18: 1474368576
+      muerte persoanje principal 8 frames_19: 1273827510
+      muerte persoanje principal 8 frames_2: -1489941873
+      muerte persoanje principal 8 frames_20: 1040501738
+      muerte persoanje principal 8 frames_21: -740068842
+      muerte persoanje principal 8 frames_22: -1958964820
+      muerte persoanje principal 8 frames_23: 1135314368
+      muerte persoanje principal 8 frames_24: -383470541
+      muerte persoanje principal 8 frames_25: 1227292225
+      muerte persoanje principal 8 frames_26: -689987192
+      muerte persoanje principal 8 frames_27: -1140201198
+      muerte persoanje principal 8 frames_28: -52594976
+      muerte persoanje principal 8 frames_29: -933549928
+      muerte persoanje principal 8 frames_3: -1930956930
+      muerte persoanje principal 8 frames_30: 614342510
+      muerte persoanje principal 8 frames_31: -814048420
+      muerte persoanje principal 8 frames_32: -1139496681
+      muerte persoanje principal 8 frames_33: -1170029572
+      muerte persoanje principal 8 frames_34: 1179583780
+      muerte persoanje principal 8 frames_35: 42796123
+      muerte persoanje principal 8 frames_36: 1129199785
+      muerte persoanje principal 8 frames_37: 1151323887
+      muerte persoanje principal 8 frames_38: 82879421
+      muerte persoanje principal 8 frames_39: 662212585
+      muerte persoanje principal 8 frames_4: 1753698172
+      muerte persoanje principal 8 frames_40: 1250943741
+      muerte persoanje principal 8 frames_41: -1976088044
+      muerte persoanje principal 8 frames_42: 1908440580
+      muerte persoanje principal 8 frames_43: -1477604039
+      muerte persoanje principal 8 frames_44: -1675107782
+      muerte persoanje principal 8 frames_45: -823185874
+      muerte persoanje principal 8 frames_46: -156662378
+      muerte persoanje principal 8 frames_47: -1302620763
+      muerte persoanje principal 8 frames_48: -1682898502
+      muerte persoanje principal 8 frames_49: 674392325
+      muerte persoanje principal 8 frames_5: -1790977609
+      muerte persoanje principal 8 frames_50: -1645982283
+      muerte persoanje principal 8 frames_51: 763802241
+      muerte persoanje principal 8 frames_52: 1946194673
+      muerte persoanje principal 8 frames_53: -634588415
+      muerte persoanje principal 8 frames_54: -1037006173
+      muerte persoanje principal 8 frames_55: 1456392605
+      muerte persoanje principal 8 frames_56: -934652763
+      muerte persoanje principal 8 frames_57: 512180609
+      muerte persoanje principal 8 frames_58: 1115196351
+      muerte persoanje principal 8 frames_59: -774438681
+      muerte persoanje principal 8 frames_6: -1197490987
+      muerte persoanje principal 8 frames_60: -214238408
+      muerte persoanje principal 8 frames_61: 1175404287
+      muerte persoanje principal 8 frames_62: 783626793
+      muerte persoanje principal 8 frames_63: 1992150025
+      muerte persoanje principal 8 frames_64: 1275551788
+      muerte persoanje principal 8 frames_65: -621825811
+      muerte persoanje principal 8 frames_66: 1151430856
+      muerte persoanje principal 8 frames_67: -1481064105
+      muerte persoanje principal 8 frames_68: -183412395
+      muerte persoanje principal 8 frames_69: -1126166334
+      muerte persoanje principal 8 frames_7: 2135807648
+      muerte persoanje principal 8 frames_70: 1285639044
+      muerte persoanje principal 8 frames_71: -1979175421
+      muerte persoanje principal 8 frames_72: 215003124
+      muerte persoanje principal 8 frames_73: 1792574790
+      muerte persoanje principal 8 frames_74: 1315121553
+      muerte persoanje principal 8 frames_75: 1828672354
+      muerte persoanje principal 8 frames_76: -763921264
+      muerte persoanje principal 8 frames_77: 1109501965
+      muerte persoanje principal 8 frames_78: 1355490402
+      muerte persoanje principal 8 frames_79: -630494687
+      muerte persoanje principal 8 frames_8: -2070788907
+      muerte persoanje principal 8 frames_80: -1449441589
+      muerte persoanje principal 8 frames_81: -1896205257
+      muerte persoanje principal 8 frames_82: -123723203
+      muerte persoanje principal 8 frames_83: 2107041446
+      muerte persoanje principal 8 frames_84: 110369463
+      muerte persoanje principal 8 frames_85: -2074534485
+      muerte persoanje principal 8 frames_86: -151225743
+      muerte persoanje principal 8 frames_87: -1460454119
+      muerte persoanje principal 8 frames_88: 725671776
+      muerte persoanje principal 8 frames_89: 1034358542
+      muerte persoanje principal 8 frames_9: 431726220
+      muerte persoanje principal 8 frames_90: -1685275580
+      muerte persoanje principal 8 frames_91: -800122003
+      muerte persoanje principal 8 frames_92: 1004990116
+      muerte persoanje principal 8 frames_93: 638644509
+      muerte persoanje principal 8 frames_94: -880138327
+      muerte persoanje principal 8 frames_95: -319128360
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
