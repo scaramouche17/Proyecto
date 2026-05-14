@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UIElements;
+using UnityEngine.SceneManagement; // Necesario para cambiar de escena
 
 public class MainMenuController : MonoBehaviour
 {
@@ -9,15 +10,18 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] private VisualTreeAsset vacioUXML;
     [SerializeField] private VisualTreeAsset accesibilidadUXML;
 
+    [Header("Configuración de Escenas")]
+    [SerializeField] private string nombreEscenaJuego = "EscenaPrincipalJuego";
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip sonidoClick;
+
     private VisualElement root;
 
     // --- ACCESIBILIDAD ---
     private bool esAltoContraste = false;
-
-    // Tamaño inicial
     private float multiplicadorFuente = 1.2f;
-
-    // Tamaño base global (px)
     private const float TAMAÑO_BASE_FUENTE = 24f;
 
     private void OnEnable()
@@ -33,13 +37,23 @@ public class MainMenuController : MonoBehaviour
         VisualElement menu = menuPrincipalUXML.Instantiate();
         ConfigurarBasePanel(menu);
 
-        menu.Q<Button>("btnContinuar").clicked += CargarVacio;
-        menu.Q<Button>("btnJugar").clicked += CargarVacio;
-        menu.Q<Button>("btnOpciones").clicked += CargarVacio;
-        menu.Q<Button>("btnCreditos").clicked += CargarCreditos;
-        menu.Q<Button>("btnSalir").clicked += SalirJuego;
+        // Conexión con el videojuego: botón Jugar
+        menu.Q<Button>("btnJugar").clicked += IniciarJuego;
+
+        // Otros botones
+        menu.Q<Button>("btnContinuar").clicked += () => { PlayClickSound(); CargarVacio(); };
+        menu.Q<Button>("btnOpciones").clicked += () => { PlayClickSound(); CargarVacio(); };
+        menu.Q<Button>("btnCreditos").clicked += () => { PlayClickSound(); CargarCreditos(); };
+        menu.Q<Button>("btnSalir").clicked += () => { PlayClickSound(); SalirJuego(); };
 
         FinalizarCarga(menu);
+    }
+
+    private void IniciarJuego()
+    {
+        PlayClickSound();
+        Debug.Log("Cargando escena: " + nombreEscenaJuego);
+        SceneManager.LoadScene(nombreEscenaJuego);
     }
 
     private void CargarCreditos()
@@ -48,7 +62,7 @@ public class MainMenuController : MonoBehaviour
         ConfigurarBasePanel(panel);
 
         panel.Q<VisualElement>("btnCerrarCreditos")
-            ?.RegisterCallback<ClickEvent>(_ => CargarMenuPrincipal());
+            ?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); CargarMenuPrincipal(); });
 
         FinalizarCarga(panel);
     }
@@ -59,7 +73,7 @@ public class MainMenuController : MonoBehaviour
         ConfigurarBasePanel(panel);
 
         panel.Q<Button>("btnVolver")
-            ?.RegisterCallback<ClickEvent>(_ => CargarMenuPrincipal());
+            ?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); CargarMenuPrincipal(); });
 
         FinalizarCarga(panel);
     }
@@ -70,18 +84,27 @@ public class MainMenuController : MonoBehaviour
         ConfigurarBasePanel(panel);
 
         panel.Q<Button>("btnContraste")
-            ?.RegisterCallback<ClickEvent>(_ => AlternarContraste());
+            ?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); AlternarContraste(); });
 
         panel.Q<Button>("btnSubirFuente")
-            ?.RegisterCallback<ClickEvent>(_ => CambiarTamañoFuente(0.1f));
+            ?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); CambiarTamañoFuente(0.1f); });
 
         panel.Q<Button>("btnBajarFuente")
-            ?.RegisterCallback<ClickEvent>(_ => CambiarTamañoFuente(-0.1f));
+            ?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); CambiarTamañoFuente(-0.1f); });
 
         panel.Q<Button>("btnVolver")
-            ?.RegisterCallback<ClickEvent>(_ => CargarMenuPrincipal());
+            ?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); CargarMenuPrincipal(); });
 
         FinalizarCarga(panel);
+    }
+
+    // --- LÓGICA DE AUDIO ---
+    private void PlayClickSound()
+    {
+        if (audioSource != null && sonidoClick != null)
+        {
+            audioSource.PlayOneShot(sonidoClick);
+        }
     }
 
     // --- LÓGICA DE ACCESIBILIDAD ---
@@ -100,24 +123,15 @@ public class MainMenuController : MonoBehaviour
 
     private void AplicarAjustesGlobales()
     {
-        // Alto contraste
         if (esAltoContraste)
             root.AddToClassList("alto-contraste-root");
         else
             root.RemoveFromClassList("alto-contraste-root");
 
-        // Tamaño de fuente consistente
         float tamañoFinal = TAMAÑO_BASE_FUENTE * multiplicadorFuente;
 
-        root.Query<Label>().ForEach(label =>
-        {
-            label.style.fontSize = tamañoFinal;
-        });
-
-        root.Query<Button>().ForEach(button =>
-        {
-            button.style.fontSize = tamañoFinal;
-        });
+        root.Query<Label>().ForEach(label => label.style.fontSize = tamañoFinal);
+        root.Query<Button>().ForEach(button => button.style.fontSize = tamañoFinal);
     }
 
     // --- UTILIDADES ---
@@ -133,7 +147,7 @@ public class MainMenuController : MonoBehaviour
         var btnAcc = panel.Q<VisualElement>("iconoAccesibilidad")
                   ?? panel.Q<VisualElement>(className: "icono-accesibilidad");
 
-        btnAcc?.RegisterCallback<ClickEvent>(_ => CargarAccesibilidad());
+        btnAcc?.RegisterCallback<ClickEvent>(_ => { PlayClickSound(); CargarAccesibilidad(); });
     }
 
     private void FinalizarCarga(VisualElement panel)

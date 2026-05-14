@@ -26,6 +26,17 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            FindObjectOfType<GameManager>().LoseLife();
+
+            // Opcional: Empujar al jugador o darle un tiempo de invulnerabilidad
+            Debug.Log("El jugador ha sido golpeado!");
+        }
+    }
+
     void Flip()
     {
         Vector3 scale = transform.localScale;
